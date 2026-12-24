@@ -31,11 +31,11 @@ I taught myself to build software and now ship production applications end to en
 - **TNT MKR** *(private)* — a live e-commerce storefront **and** back-office for my 3D-printed product business, with a 3D case configurator and a bridge that drives physical Bambu printers from orders. `Next.js · Drizzle · Stripe · three.js · CI`
 
 ### 🤖 AI &amp; cloud
-- **prism** *(releasing soon)* — a zero-dependency TypeScript library giving **Claude, Gemini, and Azure OpenAI** one clean interface; ask one model or compare all three in parallel. Fully unit-tested.
+- **[prism](https://github.com/juggernautjake/prism)** — a zero-dependency TypeScript library giving **Claude, Gemini, and Azure OpenAI** one clean interface; ask one model or compare all three in parallel. Fully unit-tested.
 - **[Dayspring](https://github.com/juggernautjake/dayspring)** — a friendly voice assistant &amp; day planner for a TV or second screen. Integrates **Google Calendar/Gmail/Drive (Google Cloud)** *and* **Microsoft 365 (Graph)** with real OAuth, and works with Claude, GPT, Grok, or a local model. `Node.js · OAuth2 · Microsoft Graph · Google APIs`
 
 ### 📚 Learning
-- **[Lantern](https://github.com/juggernautjake/lantern)** — a friendly, offline-first learning platform: self-contained courses with lessons, self-grading exercises, flashcards, a glossary, a weighted final, and a glowing AI tutor. *(Live browser demo coming soon.)* `Node.js · SQLite · Supabase`
+- **[Lantern](https://github.com/juggernautjake/lantern)** — a friendly, offline-first learning platform: self-contained courses with lessons, self-grading exercises, flashcards, a glossary, a weighted final, and a glowing AI tutor. *(Live browser demo: [juggernautjake.github.io/lantern-demo](https://juggernautjake.github.io/lantern-demo/).)* `Node.js · SQLite · Supabase`
 
 ### 🎮 Games
 - **[multiplayer-game](https://github.com/juggernautjake/multiplayer-game)** — a 3D online action game in Godot 4 with real netcode (client prediction + server rewind), a boss fight, and auto-updating releases. Host or join with an invite code. `Godot · GDScript`
@@ -49,6 +49,6 @@ Margins (a reading companion PWA), a Bible study suite, an OpenRGB lighting cont
 ### 📄 Résumé &amp; contact
 - 💼 **LinkedIn:** [jacob-maddux](https://www.linkedin.com/in/jacob-maddux-4bb64bab)
 - 📬 **Email:** jacobmaddux96@gmail.com
-- 🌐 **Portfolio:** [juggernautjake.github.io](https://juggernautjake.github.io) *(rebuild in progress)*
+- 🌐 **Portfolio:** [juggernautjake.github.io](https://juggernautjake.github.io)
 
 <sub>Most of my strongest work lives in private repositories (client and in-development projects) — happy to walk through any of it or share a demo on request.</sub>
