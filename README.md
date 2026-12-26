@@ -46,6 +46,13 @@ Margins (a reading companion PWA), a Bible study suite, an OpenRGB lighting cont
 
 ---
 
+### 📜 Certifications
+**Google AI Essentials** (Google / Coursera, 2026) &nbsp;·&nbsp; **Codecademy:** Learn JavaScript, Learn HTML, Learn SQL (2026)
+
+<sub>In progress: Microsoft Azure Fundamentals (AZ-900) · IBM SkillsBuild: Artificial Intelligence</sub>
+
+---
+
 ### 📄 Résumé &amp; contact
 - 💼 **LinkedIn:** [jacob-maddux](https://www.linkedin.com/in/jacob-maddux-4bb64bab)
 - 📬 **Email:** jacobmaddux96@gmail.com
